@@ -1,6 +1,9 @@
 Welcome to the PSII fluorescence Monte-Carlo simulation wiki!
 
 It's purpose is to simulate the induction of fluorescence with a time-step of 100us. It returns a plot of time-dependent fluorescence and PQ traces, and QA and QB traces in all their reduction states. 
+![Examplary plot]()
+
+
 
 At each time-step it follows the sequence:
 
@@ -13,7 +16,7 @@ At each time-step it follows the sequence:
 7. check if the PQH2 (QB2-) diffuse from the QB pocket
 
 The list of possible states of PSII (nodes), transitions (edges) are stored in a form of a graph.The transition scheme for the FluorescencePSIIsLayersLeafSimulatedTransitionsGraph.py:
-![Transition Graph](https://github.com/LudwikBielczynski/Fluorescence-Monte-Carlo-simulation/blob/master/2015.12.26%20Monte%20carlo%20simulation%20only%20Scheme.jpeg)
+![Transition Graph](https://github.com/LudwikBielczynski/Fluorescence-Monte-Carlo-simulation/blob/master/pictures/Monte%20carlo%20simulation%20only%20Scheme.jpeg)
 
 The probabilities for transitions are taken from Lazar and Schansker, 2009 and addapted to the fixed 100us time-step as follows:
 - P_ABS = photonFlux/leafArea * PSIIsize
