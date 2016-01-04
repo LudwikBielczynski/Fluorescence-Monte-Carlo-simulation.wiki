@@ -1,7 +1,7 @@
 Welcome to the PSII fluorescence Monte-Carlo simulation wiki!
 
 It's purpose is to simulate the induction of fluorescence with a time-step of 100us. It returns a plot of time-dependent fluorescence and PQ traces, and QA and QB traces in all their reduction states. 
-![Examplary plot]()
+![Examplary plot](https://github.com/LudwikBielczynski/Fluorescence-Monte-Carlo-simulation/blob/master/pictures/Monte%20carlo%20simulation%20examplary%20plot.jpeg)
 
 
 
