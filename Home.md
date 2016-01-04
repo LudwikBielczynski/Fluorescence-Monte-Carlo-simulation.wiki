@@ -1,6 +1,6 @@
 Welcome to the PSII fluorescence Monte-Carlo simulation wiki!
 
-The simulation simulates the induction of fluorescence with a time-step of 100us. It returns a plot of time-dependent fluorescence and PQ traces, and QA and QB traces in all their reduction states. 
+It's purpose is to simulate the induction of fluorescence with a time-step of 100us. It returns a plot of time-dependent fluorescence and PQ traces, and QA and QB traces in all their reduction states. 
 
 At each time-step it follows the sequence:
 
