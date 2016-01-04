@@ -24,19 +24,19 @@ The probabilities for transitions are taken from Lazar and Schansker, 2009 and a
 
 At each time-step it follows the sequence:
 
-1. check if the photon can be absorbed; perform the transition to the corresponding excited state node
-2. as the probability for electron transfer to the QA is equal to 1, if the excited state leads to electron transfer to QA (node 1, 5 and 9) perform the transition to a corresponding QA- state instantly (node 2, 5 and 10)
-3. if only one type of electron transfer is possible it check if it can be performed
-4. if two electron transfers can be performed check if any transition can be made. Later check which transition is performed.
-5. check if there is an excitation decay possible to be performed
-6. if yes it check if a photon is fluoresced
-7. check if the PQH2 (QB2-) diffuse from the QB pocket
+1. Check if the photon can be absorbed; perform the transition to the corresponding excited state node.
+2. As the probability for electron transfer to the QA is equal to 1, if the excited state leads to electron transfer to QA (node 1, 5 and 9) perform the transition to a corresponding QA- state instantly (node 2, 5 and 10).
+3. If only one type of electron transfer is possible it check if it can be performed.
+4. If two electron transfers can be performed check if any transition can be made. Later check which transition is performed.
+5. Check if there is an excitation decay possible to be performed.
+6. If yes it check if a photon is fluoresced.
+7. Check if the PQH2 (QB2-) diffuse from the QB pocket.
 
 The initial conditions selected for the simulation are as follows:
-- number of PSII reaction centers = 1 000
-- time-steps = 10 000
-- size of PSII = 1
-- layers = 1
-- leaf area = 1 000
-- photon flux = 1 000
+- Number of PSII reaction centers = 1 000
+- Time-steps = 10 000
+- Size of PSII = 1
+- Layers = 1
+- Leaf area = 1 000
+- Photon flux = 1 000
 - PQ number = 3 750 (based on Oja et al., 2011)
