@@ -1,4 +1,4 @@
-# PSII fluorescence Monte-Carlo simulation
+# Monte-Carlo simulation of the induction of fluorescence (OJIP) 
 
 It's purpose is to simulate the induction of fluorescence with a time-step of 100us. It returns a plot of time-dependent fluorescence and PQ traces, and QA and QB traces in all their reduction states. 
 
