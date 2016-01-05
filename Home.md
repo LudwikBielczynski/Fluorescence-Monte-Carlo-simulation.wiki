@@ -4,7 +4,7 @@ It's purpose is to simulate the induction of fluorescence with a time-step of 10
 
 ![Examplary plot](https://github.com/LudwikBielczynski/Fluorescence-Monte-Carlo-simulation/blob/master/pictures/Monte%20carlo%20simulation%20examplary%20plot.jpeg)
 
-The list of possible states of PSII (nodes), transitions (edges) are stored in a form of a graph.The transition scheme for the FluorescencePSIIsLayersLeafSimulatedTransitionsGraph.py:
+The list of possible states of PSII (nodes), transitions (edges) are stored in a form of a graph.The transition scheme for the OJIPMonteCarlo.py:
 ![Transition Graph](https://github.com/LudwikBielczynski/Fluorescence-Monte-Carlo-simulation/blob/master/pictures/Monte%20carlo%20simulation%20only%20Scheme.jpeg)
 
 The probabilities for transitions are taken from Lazar and Schansker, 2009 and addapted to the fixed 100us time-step as follows:
